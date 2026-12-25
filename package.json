@@ -15,7 +15,7 @@
     "check": "npm run lint && npm run typecheck && npm test"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.21.0"
+    "@anthropic-ai/sdk": "^1.24.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
